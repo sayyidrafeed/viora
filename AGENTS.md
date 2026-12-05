@@ -42,4 +42,4 @@ Sedikit test, masing-masing menangkap bug nyata. Integrasi memakai Postgres, Red
 
 ## Mesin dev
 
-Node 26 LTS (`.node-version`) untuk bin tooling, Bun 1.4.4 untuk runtime. RAM 16 GB dipakai bersama. Jalankan perintah berat lewat `gated-run heavy|light <cmd>` kalau tersedia, dan jangan jalankan suite penuh paralel.
+Node 26 LTS (`.node-version`) untuk bin tooling, Bun 1.4.5 untuk runtime. RAM 16 GB dipakai bersama. Jalankan perintah berat lewat `gated-run heavy|light <cmd>` kalau tersedia, dan jangan jalankan suite penuh paralel.

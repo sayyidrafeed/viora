@@ -7,7 +7,7 @@
     "typecheck": "tsc -p ."
   },
   "dependencies": {
-    "@platformatic/kafka": "2.14.0"
+    "@platformatic/kafka": "2.20.0"
   },
   "devDependencies": {
     "@viora/config": "workspace:*"

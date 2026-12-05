@@ -44,7 +44,7 @@ docs/        grand plan, verifikasi klaim, flow lo-fi, diagram
 
 ## Menjalankan lokal
 
-Butuh Bun 1.4.4, Node 26 LTS (`.node-version`, dipakai bin tooling seperti Vite dan hey-api), dan Docker. Semua port host digeser +10000 dari default supaya tidak bentrok dengan proyek lain: Postgres 15432, PgBouncer 16432, Redis 16379, Redpanda 19092, Kong 18000 (proxy) dan 18001 (admin), service 13001 sampai 13011.
+Butuh Bun 1.4.5, Node 26 LTS (`.node-version`, dipakai bin tooling seperti Vite dan hey-api), dan Docker. Semua port host digeser +10000 dari default supaya tidak bentrok dengan proyek lain: Postgres 15432, PgBouncer 16432, Redis 16379, Redpanda 19092, Kong 18000 (proxy) dan 18001 (admin), service 13001 sampai 13011.
 
 ```bash
 bun install
