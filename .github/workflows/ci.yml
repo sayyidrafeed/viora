@@ -26,7 +26,7 @@ jobs:
           node-version-file: .node-version
       - uses: oven-sh/setup-bun@v2
         with:
-          bun-version: 1.4.4
+          bun-version: 1.4.5
       - run: bun install --frozen-lockfile
       - run: bunx oxlint .
       - run: bunx turbo run typecheck
@@ -53,7 +53,7 @@ jobs:
           node-version-file: .node-version
       - uses: oven-sh/setup-bun@v2
         with:
-          bun-version: 1.4.4
+          bun-version: 1.4.5
       - run: bun install --frozen-lockfile
       - name: kunci JWT khusus run ini dan kong.yaml yang memuatnya
         run: |
