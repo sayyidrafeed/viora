@@ -31,5 +31,8 @@
     "oxlint": "1.96.0",
     "turbo": "2.11.13",
     "typescript": "7.0.2"
+  },
+  "overrides": {
+    "cross-spawn": "7.1.2"
   }
 }
